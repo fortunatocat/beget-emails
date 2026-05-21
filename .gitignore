@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# browser profile (cookies, cache, etc.)
+profile/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# results (folders ending in 8-digit date, optionally with -N suffix)
+*[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]/
+*[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-*/
+
+# screenshots / scratch
+scrins/
